@@ -1,0 +1,17 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor & OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
