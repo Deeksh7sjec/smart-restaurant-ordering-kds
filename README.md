@@ -62,3 +62,5 @@ cd frontend
 npm install
 npm run dev
 ```
+
+- **Git Attribution:** Verified local author email (deekshud98@gmail.com) for contribution tracking.
